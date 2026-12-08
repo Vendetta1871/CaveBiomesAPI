@@ -58,7 +58,7 @@ public final class AlfheimConflict {
             return;
         }
         if (FMLCommonHandler.instance().getSide() == Side.CLIENT) {
-            throw new AlfheimErrorScreen();
+            AlfheimErrorScreen.raise();
         }
         throw new LoaderException(TITLE + ". " + String.join(" ", messageLines()));
     }

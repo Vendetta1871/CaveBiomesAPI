@@ -15,6 +15,16 @@ public class AlfheimErrorScreen extends CustomModLoadingErrorDisplayException {
         super(AlfheimConflict.TITLE, null);
     }
 
+    /**
+     * Throws the screen. Kept here so common code only references this client-only class
+     * through a static call, which the JVM resolves lazily: a {@code throw new} in common
+     * code makes the verifier load the class (and its client-only superclass) on a
+     * dedicated server too.
+     */
+    public static void raise() {
+        throw new AlfheimErrorScreen();
+    }
+
     @Override
     public void initGui(GuiErrorScreen errorScreen, FontRenderer fontRenderer) {
         // The whole refusal is static text; nothing to set up.
