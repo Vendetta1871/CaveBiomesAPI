@@ -14,6 +14,16 @@
 [curseforge-badge]: https://raw.githubusercontent.com/Vendetta1871/CaveBiomesAPI/main/docs/badges/curseforge.svg
 [curseforge]: https://www.curseforge.com/minecraft/mc-mods/cavebiomesapi
 
+> [!IMPORTANT]
+> **CaveBiomesAPI is no longer maintained. 1.1.6 is its final release.**
+>
+> It was built for [Caves Not Cliffs](https://github.com/Vendetta1871/Caves-Not-Cliffs), which is
+> discontinued too. Players should move to
+> [Caves & Cliffs Backport](https://www.curseforge.com/minecraft/mc-mods/caves-cliffs-backport) with
+> [Backport Core](https://www.curseforge.com/minecraft/mc-mods/backport-core), which brings its own
+> extended world height. 1.1.6 fixes dedicated servers crashing on start; there will be no further
+> updates. The source stays available here.
+
 **CaveBiomesAPI** is a core/library mod for Minecraft 1.12.2 designed specifically for mod developers. It significantly expands the vanilla world generation capabilities by introducing vertical (3D) biomes and custom world height limits.
 
 If you've ever wanted to create massive underground ecosystems with different biomes stacked beneath the surface, or high mountains scrapping the sky, this API is for you!

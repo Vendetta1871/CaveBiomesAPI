@@ -1,4 +1,13 @@
 1.12.x Changelog
+1.1.6
+-------
+ - Final release: CaveBiomesAPI is no longer maintained, together with Caves
+   Not Cliffs, its main user. Players should move to Caves & Cliffs Backport
+   (https://www.curseforge.com/minecraft/mc-mods/caves-cliffs-backport).
+ - Fix dedicated servers crashing on start (NoClassDefFoundError:
+   net/celestiald/cavebiomes/client/AlfheimErrorScreen): the Alfheim check
+   made the server load a client-only class.
+
 1.1.5
 -------
  - Refuse to start next to Alfheim while the world height is extended: Alfheim
